@@ -1,0 +1,7 @@
+node_modules/
+chain-iq-frontend/node_modules/
+backend/database.sqlite
+.cache/
+.env
+.env.*
+*.log

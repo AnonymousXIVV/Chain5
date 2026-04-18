@@ -1,0 +1,267 @@
+Starting Chain-IQ backend (PHP + SQLite)...
+PHP backend started (PID: 2502)
+Starting Chain-IQ frontend (React)...
+
+> chain-iq-frontend@0.1.0 start
+> PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K[Sat Apr 18 12:25:01 2026] PHP 8.2.29 Development Server (http://127.0.0.1:8000) started
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:2521) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:2521) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 57) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 41:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 45:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 57) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 41:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 45:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55264 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55272 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55288 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55264 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55294 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55272 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55288 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55296 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55294 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55298 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55296 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55298 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55314 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55322 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55314 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55332 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55322 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55340 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55332 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55342 Accepted
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55340 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55342 Closing
+[Sat Apr 18 12:25:15 2026] 127.0.0.1:55352 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55352 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55362 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55362 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55370 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55370 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55378 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55378 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55394 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55394 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55396 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55396 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55404 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55404 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55412 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55412 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55428 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55440 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55428 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55440 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55450 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55450 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55460 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55460 Closing
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55468 Accepted
+[Sat Apr 18 12:25:16 2026] 127.0.0.1:55468 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:57988 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58002 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:57988 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58012 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58002 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58014 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58012 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58014 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58026 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58042 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58050 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58062 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58074 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58026 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58042 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58050 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58062 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58074 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58088 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58096 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58110 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58088 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58096 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58110 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58122 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58134 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58136 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58150 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58152 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58122 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58134 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58136 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58150 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58152 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58166 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58166 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58176 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58176 Closing
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58180 Accepted
+[Sat Apr 18 12:25:25 2026] 127.0.0.1:58180 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:38038 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:38046 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:38038 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:38046 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:38056 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:38070 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:38056 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:38070 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60092 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60092 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60098 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60102 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60112 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60116 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60098 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60122 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60102 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60112 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60116 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60122 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60124 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60130 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60124 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60140 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60130 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60154 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60140 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60154 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60160 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60160 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60164 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60180 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60190 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60164 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60180 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60190 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60202 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60202 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60218 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60232 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60218 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60232 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60244 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60244 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60254 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60260 Accepted
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60254 Closing
+[Sat Apr 18 12:26:02 2026] 127.0.0.1:60260 Closing
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 57) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 41:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 45:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 57) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 41:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 45:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 864:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 872:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 2264:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 2264:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2265:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 2265:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2282:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2282:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2950:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2956:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2956:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 3062:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 3244:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 3263:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3284:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 3290:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3330:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 5114:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5597:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5669:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6416:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 57) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 41:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 45:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 864:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 872:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 2264:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 2264:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2265:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 2265:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2282:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2282:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2950:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2956:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2956:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 3062:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 3244:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 3263:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3284:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 3290:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3330:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 5114:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5597:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5669:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6416:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 57) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 41:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 45:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m

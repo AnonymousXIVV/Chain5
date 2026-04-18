@@ -1,0 +1,319 @@
+Starting Chain-IQ backend (PHP + SQLite)...
+PHP backend started (PID: 3008)
+Starting Chain-IQ frontend (React)...
+[Sat Apr 18 12:26:33 2026] PHP 8.2.29 Development Server (http://127.0.0.1:8000) started
+
+> chain-iq-frontend@0.1.0 start
+> PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:3027) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:3027) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/Header.js
+  [1mLine 6:32:[22m  'cryptoDataState' is assigned a value but never used       [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:49:[22m  'transactionDataState' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:71:[22m  'cardDataState' is assigned a value but never used         [33m[4mno-unused-vars[24m[39m
+
+src/LandingPage.js
+  [1mLine 175:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 176:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 177:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 178:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 181:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 182:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 183:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 864:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 872:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 2264:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 2264:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2265:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 2265:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2282:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2282:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2950:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2956:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2956:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 3062:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 3244:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 3263:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3284:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 3290:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3330:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 5114:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5597:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5669:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6416:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 57) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 41:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 45:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin/components/CardManagement/CardManagement.jsx
+  [1mLine 5:10:[22m  'FontAwesomeIcon' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:10:[22m  'faPen' is defined but never used            [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:17:[22m  'faThumbtack' is defined but never used      [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:30:[22m  'faSnowflake' is defined but never used      [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:43:[22m  'faBan' is defined but never used            [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/CryptoAddresses/CryptoAddresses.jsx
+  [1mLine 4:39:[22m   'generatePlaceholderAddress' is defined but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:46:[22m   'faChevronRight' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 348:6:[22m  React Hook useEffect has a missing dependency: 'searchUsers'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 370:9:[22m  'globalTotalPages' is assigned a value but never used                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:9:[22m  'clientTotalPages' is assigned a value but never used                                                           [33m[4mno-unused-vars[24m[39m
+
+src/admin/data/data.js
+  [1mLine 1:16:[22m  'uuidv4' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/Modals.js
+  [1mLine 260:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 260:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+src/contexts/DataContext.js
+  [1mLine 262:6:[22m  React Hook useEffect has a missing dependency: 'cryptoDataState'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/Cards.js
+  [1mLine 19:8:[22m  React Hook useEffect has a missing dependency: 'selectedCard'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/Header.js
+  [1mLine 6:32:[22m  'cryptoDataState' is assigned a value but never used       [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:49:[22m  'transactionDataState' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:71:[22m  'cardDataState' is assigned a value but never used         [33m[4mno-unused-vars[24m[39m
+
+src/LandingPage.js
+  [1mLine 175:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 176:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 177:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 178:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 181:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 182:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 183:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 864:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 872:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 2264:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 2264:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 2265:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 2265:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2282:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2282:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2950:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2956:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2956:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 3062:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 3244:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 3263:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3284:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 3290:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3330:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 5114:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5597:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5669:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6416:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/Balances/Balances.jsx
+  [1mLine 23:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 57) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 41:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 45:6:[22m  React Hook useEffect has a missing dependency: 'searchLeads'. Either include it or remove the dependency array                                                                                                        [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin/components/CardManagement/CardManagement.jsx
+  [1mLine 5:10:[22m  'FontAwesomeIcon' is defined but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:10:[22m  'faPen' is defined but never used            [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:17:[22m  'faThumbtack' is defined but never used      [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:30:[22m  'faSnowflake' is defined but never used      [33m[4mno-unused-vars[24m[39m
+  [1mLine 6:43:[22m  'faBan' is defined but never used            [33m[4mno-unused-vars[24m[39m
+
+src/admin/components/CryptoAddresses/CryptoAddresses.jsx
+  [1mLine 4:39:[22m   'generatePlaceholderAddress' is defined but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:46:[22m   'faChevronRight' is defined but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 348:6:[22m  React Hook useEffect has a missing dependency: 'searchUsers'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 370:9:[22m  'globalTotalPages' is assigned a value but never used                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 385:9:[22m  'clientTotalPages' is assigned a value but never used                                                           [33m[4mno-unused-vars[24m[39m
+
+src/admin/data/data.js
+  [1mLine 1:16:[22m  'uuidv4' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/components/Modals.js
+  [1mLine 260:59:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 260:163:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+src/contexts/DataContext.js
+  [1mLine 262:6:[22m  React Hook useEffect has a missing dependency: 'cryptoDataState'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/pages/Cards.js
+  [1mLine 19:8:[22m  React Hook useEffect has a missing dependency: 'selectedCard'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35632 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35632 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35634 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35636 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35634 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35642 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35636 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35646 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35642 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35646 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35654 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35670 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35654 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35670 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35676 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35692 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35676 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35702 Accepted
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35692 Closing
+[Sat Apr 18 12:26:43 2026] 127.0.0.1:35702 Closing
+[Sat Apr 18 12:26:44 2026] 127.0.0.1:35716 Accepted
+[Sat Apr 18 12:26:44 2026] 127.0.0.1:35716 Closing
+[Sat Apr 18 12:26:44 2026] 127.0.0.1:35726 Accepted
+[Sat Apr 18 12:26:44 2026] 127.0.0.1:35726 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35742 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35742 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35748 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35756 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35748 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35766 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35756 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35766 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35778 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35780 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35778 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35790 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35780 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35806 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35790 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35808 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35806 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35820 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35808 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35830 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35820 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35830 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35842 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35842 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35846 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35846 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35850 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35856 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35850 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35868 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35856 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35874 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35868 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35874 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35888 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35888 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35902 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35902 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35908 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35922 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35908 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35922 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35924 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35924 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35934 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35936 Accepted
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35934 Closing
+[Sat Apr 18 12:26:48 2026] 127.0.0.1:35936 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35862 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35862 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35876 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35876 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35886 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35902 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35886 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35902 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35912 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35918 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35912 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35918 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35926 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35926 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35934 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35940 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35934 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35940 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35944 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35944 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35946 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35946 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35954 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35954 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35964 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35964 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35972 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35972 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35988 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35988 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35990 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35990 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35994 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:35994 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:36004 Accepted
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:36004 Closing
+[Sat Apr 18 12:29:43 2026] 127.0.0.1:36006 Accepted
+[Sat Apr 18 12:29:44 2026] 127.0.0.1:36006 Closing
+[Sat Apr 18 12:29:44 2026] 127.0.0.1:36010 Accepted
+[Sat Apr 18 12:29:44 2026] 127.0.0.1:36010 Closing
+[Sat Apr 18 12:29:45 2026] 127.0.0.1:36022 Accepted
+[Sat Apr 18 12:29:45 2026] 127.0.0.1:36036 Accepted
+[Sat Apr 18 12:29:45 2026] 127.0.0.1:36022 Closing
+[Sat Apr 18 12:29:45 2026] 127.0.0.1:36036 Closing
+[Sat Apr 18 12:29:45 2026] 127.0.0.1:36048 Accepted
+[Sat Apr 18 12:29:45 2026] 127.0.0.1:36048 Closing
+[Sat Apr 18 12:29:45 2026] 127.0.0.1:36050 Accepted
+[Sat Apr 18 12:29:45 2026] 127.0.0.1:36050 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38294 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38294 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38304 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38304 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38312 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38312 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38320 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38320 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38322 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38322 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38338 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38338 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38342 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38342 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38358 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38358 Closing
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38368 Accepted
+[Sat Apr 18 12:37:38 2026] 127.0.0.1:38368 Closing
+[Sat Apr 18 12:37:39 2026] 127.0.0.1:38374 Accepted
+[Sat Apr 18 12:37:39 2026] 127.0.0.1:38374 Closing
+[Sat Apr 18 12:37:39 2026] 127.0.0.1:38380 Accepted
+[Sat Apr 18 12:37:39 2026] 127.0.0.1:38380 Closing
+[Sat Apr 18 12:37:39 2026] 127.0.0.1:38384 Accepted
+[Sat Apr 18 12:37:39 2026] 127.0.0.1:38384 Closing

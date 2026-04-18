@@ -1,0 +1,863 @@
+Starting Chain-IQ backend (PHP + SQLite)...
+PHP backend started (PID: 1872)
+Starting Chain-IQ frontend (React)...
+[Fri Apr 17 21:59:25 2026] PHP 8.2.29 Development Server (http://127.0.0.1:8000) started
+
+> chain-iq-frontend@0.1.0 start
+> PORT=5000 HOST=0.0.0.0 DANGEROUSLY_DISABLE_HOST_CHECK=true react-scripts start
+
+[1G[0K[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[36mAttempting to bind to HOST environment variable: [33m[1m0.0.0.0[22m[39m[36m[39m
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: [33mhttps://cra.link/advanced-config[39m
+
+Browserslist: browsers data (caniuse-lite) is 6 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:1891) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:1891) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[H[36mStarting the development server...[39m
+[36m[39m
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.31.76.130:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54716 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54716 Closing
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54724 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54724 Closing
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54740 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54740 Closing
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54744 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54744 Closing
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54756 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54756 Closing
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54762 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54770 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54762 Closing
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54780 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54770 Closing
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54780 Closing
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54796 Accepted
+[Fri Apr 17 21:59:31 2026] 127.0.0.1:54796 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54810 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54822 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54810 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54824 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54822 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54824 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54840 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54840 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54854 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54858 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54864 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54874 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54890 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54854 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54858 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54864 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54874 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54890 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54906 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54906 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54912 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54912 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54916 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54916 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54930 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54930 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54942 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54942 Closing
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54956 Accepted
+[Fri Apr 17 21:59:32 2026] 127.0.0.1:54956 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45540 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45540 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45554 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45556 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45558 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45568 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45580 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45586 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45554 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45556 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45592 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45558 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45568 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45580 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45586 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45592 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45602 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45612 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45602 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45612 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45618 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45620 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45618 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45628 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45620 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45628 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45634 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45650 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45660 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45634 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45650 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45672 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45660 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45672 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45686 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45700 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45686 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45700 Closing
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45702 Accepted
+[Fri Apr 17 21:59:38 2026] 127.0.0.1:45702 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33810 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33810 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33816 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33822 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33832 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33834 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33836 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33816 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33822 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33832 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33834 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33836 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33848 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33856 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33848 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33856 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33866 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33880 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33866 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33888 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33894 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33880 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33900 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33888 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33894 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33900 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33906 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33908 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33906 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33910 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33908 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33920 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33910 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33920 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33932 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33932 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33944 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33944 Closing
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33950 Accepted
+[Fri Apr 17 21:59:46 2026] 127.0.0.1:33950 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33952 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33952 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33960 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33970 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33960 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33976 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33970 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33986 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33976 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33996 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33986 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34000 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:33996 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34008 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34000 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34008 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34012 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34014 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34016 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34012 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34014 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34016 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34022 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34022 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34024 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34024 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34036 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34036 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34052 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34064 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34052 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34064 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34070 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34070 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34084 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34084 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34090 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34092 Accepted
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34090 Closing
+[Fri Apr 17 21:59:55 2026] 127.0.0.1:34092 Closing
+[Fri Apr 17 22:00:15 2026] 127.0.0.1:34314 Accepted
+[Fri Apr 17 22:00:15 2026] 127.0.0.1:34314 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43476 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43476 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43480 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43480 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43496 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43496 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43510 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43510 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43518 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43518 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43528 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43528 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43542 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43542 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43548 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43548 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43550 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43550 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43562 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43562 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43572 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43586 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43572 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43586 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43590 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43590 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43606 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43606 Closing
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43614 Accepted
+[Fri Apr 17 22:02:23 2026] 127.0.0.1:43614 Closing
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43628 Accepted
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43628 Closing
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43632 Accepted
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43632 Closing
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43638 Accepted
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43638 Closing
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43644 Accepted
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43644 Closing
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43648 Accepted
+[Fri Apr 17 22:02:24 2026] 127.0.0.1:43648 Closing
+[Fri Apr 17 22:03:33 2026] 127.0.0.1:40306 Accepted
+[Fri Apr 17 22:03:33 2026] 127.0.0.1:40306 Closing
+[Fri Apr 17 22:03:33 2026] 127.0.0.1:40308 Accepted
+[Fri Apr 17 22:03:33 2026] 127.0.0.1:40316 Accepted
+[Fri Apr 17 22:03:33 2026] 127.0.0.1:40308 Closing
+[Fri Apr 17 22:03:33 2026] 127.0.0.1:40330 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40316 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40346 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40330 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40352 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40346 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40356 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40352 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40370 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40356 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40370 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40386 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40400 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40416 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40428 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40386 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40400 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40416 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40428 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40432 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40432 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40446 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40454 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40456 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40460 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40446 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40476 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40454 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40456 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40460 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40476 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40484 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40484 Closing
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40500 Accepted
+[Fri Apr 17 22:03:34 2026] 127.0.0.1:40500 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37870 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37884 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37870 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37892 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37884 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37898 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37892 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37914 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37898 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37918 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37914 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37918 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37922 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37922 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37934 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37934 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37950 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37950 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37960 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37960 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37968 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37968 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37970 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37970 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37974 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37974 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37986 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37986 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37994 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:37994 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38004 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38018 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38004 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38026 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38018 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38034 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38026 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38034 Closing
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38046 Accepted
+[Fri Apr 17 22:04:25 2026] 127.0.0.1:38046 Closing
+[Fri Apr 17 22:06:10 2026] 127.0.0.1:35472 Accepted
+[Fri Apr 17 22:06:10 2026] 127.0.0.1:35472 Closing
+[Fri Apr 17 22:08:11 2026] 127.0.0.1:35316 Accepted
+[Fri Apr 17 22:08:11 2026] 127.0.0.1:35316 Closing
+[Fri Apr 17 22:08:19 2026] 127.0.0.1:53938 Accepted
+[Fri Apr 17 22:08:19 2026] 127.0.0.1:53938 Closing
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53940 Accepted
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53950 Accepted
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53940 Closing
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53954 Accepted
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53950 Closing
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53964 Accepted
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53954 Closing
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53966 Accepted
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53964 Closing
+[Fri Apr 17 22:08:23 2026] 127.0.0.1:53966 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:53980 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:53996 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:53980 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54000 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54010 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54000 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:53996 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54010 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54022 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54022 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54030 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54030 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54040 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54040 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54042 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54042 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54044 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54044 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54046 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54056 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54046 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54056 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54072 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54072 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54088 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54088 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54102 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54102 Closing
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54104 Accepted
+[Fri Apr 17 22:08:24 2026] 127.0.0.1:54104 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44012 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44012 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44024 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44024 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44030 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44030 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44042 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44056 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44042 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44070 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44056 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44072 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44070 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44084 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44072 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44084 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44096 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44110 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44124 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44136 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44096 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44110 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44124 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44136 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44138 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44138 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44154 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44154 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44170 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44174 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44182 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44188 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44170 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44174 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44204 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44182 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44188 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44204 Closing
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44218 Accepted
+[Fri Apr 17 22:08:30 2026] 127.0.0.1:44218 Closing
+[Fri Apr 17 22:09:01 2026] 127.0.0.1:39848 Accepted
+[Fri Apr 17 22:09:01 2026] 127.0.0.1:39848 Closing
+[Fri Apr 17 22:09:01 2026] 127.0.0.1:39858 Accepted
+[Fri Apr 17 22:09:01 2026] 127.0.0.1:39858 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52866 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52866 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52876 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52882 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52876 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52896 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52882 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52912 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52896 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52926 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52912 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52928 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52926 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52942 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52928 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52942 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52958 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52970 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52958 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52970 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52984 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52988 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52984 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53002 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53002 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:52988 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53006 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53020 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53006 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53026 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53020 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53040 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53026 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53042 Accepted
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53040 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53042 Closing
+[Fri Apr 17 22:09:08 2026] 127.0.0.1:53056 Accepted
+[Fri Apr 17 22:09:09 2026] 127.0.0.1:53056 Closing
+[Fri Apr 17 22:09:09 2026] 127.0.0.1:53064 Accepted
+[Fri Apr 17 22:09:09 2026] 127.0.0.1:53064 Closing
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59188 Accepted
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59188 Closing
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59202 Accepted
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59210 Accepted
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59202 Closing
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59216 Accepted
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59210 Closing
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59224 Accepted
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59216 Closing
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59230 Accepted
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59224 Closing
+[Fri Apr 17 22:09:17 2026] 127.0.0.1:59230 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59240 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59240 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59254 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59254 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59264 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59264 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59272 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59272 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59274 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59286 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59274 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59286 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59294 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59294 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59310 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59310 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59318 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59318 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59328 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59328 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59330 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59344 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59330 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59344 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59348 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59348 Closing
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59356 Accepted
+[Fri Apr 17 22:09:18 2026] 127.0.0.1:59356 Closing
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45326 Accepted
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45336 Accepted
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45326 Closing
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45336 Closing
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45340 Accepted
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45346 Accepted
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45340 Closing
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45360 Accepted
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45346 Closing
+[Fri Apr 17 22:13:26 2026] 127.0.0.1:45360 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45368 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45368 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45372 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45372 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45388 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45388 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45394 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45394 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45410 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45410 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45426 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45440 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45426 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45452 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45440 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45454 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45452 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45458 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45454 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45458 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45464 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45464 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45472 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45472 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45474 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45474 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45482 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45482 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45484 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45484 Closing
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45496 Accepted
+[Fri Apr 17 22:13:27 2026] 127.0.0.1:45496 Closing
+[Fri Apr 17 22:17:06 2026] 127.0.0.1:35096 Accepted
+[Fri Apr 17 22:17:06 2026] 127.0.0.1:35096 Closing
+[2J[3J[HCompiling...
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view [1mchain-iq-frontend[22m in the browser.
+
+  [1mLocal:[22m            http://localhost:[1m5000[22m
+  [1mOn Your Network:[22m  http://172.31.76.130:[1m5000[22m
+
+Note that the development build is not optimized.
+To create a production build, use [36mnpm run build[39m.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1922:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1922:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1923:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1923:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1940:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1940:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2602:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2608:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2608:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2714:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2896:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2918:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2939:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2945:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2993:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4776:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5259:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5331:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6078:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1922:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1922:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1923:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1923:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1940:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1940:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2602:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2608:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2608:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2714:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2896:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2918:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2939:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2945:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2993:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4776:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5259:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5331:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6078:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1922:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1922:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1923:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1923:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1940:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1940:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2602:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2608:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2608:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2714:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2896:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2918:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2939:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2945:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2993:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4776:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5259:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5331:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6078:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1922:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1922:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1923:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1923:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1940:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1940:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2602:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2608:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2608:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2714:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2896:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2918:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2939:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2945:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2993:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4776:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5259:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5331:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6078:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1934:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1934:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1935:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1935:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1952:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1952:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2614:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2620:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2620:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2726:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2908:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2930:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2951:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2957:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3005:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4788:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5271:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5343:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6090:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1934:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1934:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1935:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1935:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1952:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1952:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2614:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2620:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2620:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2726:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2908:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2930:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2951:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2957:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3005:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4788:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5271:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5343:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6090:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1934:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1934:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1935:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1935:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1952:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1952:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2614:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2620:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2620:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2726:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2908:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2930:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2951:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2957:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3005:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4788:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5271:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5343:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6090:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1934:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1934:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1935:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1935:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1952:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1952:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2614:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2620:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2620:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2726:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2908:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2930:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2951:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2957:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3005:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4788:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5271:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5343:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6090:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1950:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1950:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1951:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1951:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1968:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1968:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2630:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2636:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2636:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2742:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2924:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2946:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2967:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2973:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3021:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4804:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5287:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5359:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6106:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+Search for the [4m[33mkeywords[39m[24m to learn more about each warning.
+To ignore, add [36m// eslint-disable-next-line[39m to the line before.
+
+[1m[33mWARNING[39m[22m in [eslint] 
+src/admin/App.jsx
+  [1mLine 26:10:[22m    'adminNavItems' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 318:11:[22m   'status' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 407:7:[22m    'countByRole' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 408:7:[22m    'countOnlineByRole' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 656:10:[22m   'editingField' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 664:10:[22m   'staffMemberName' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 1950:10:[22m  'leaderId' is assigned a value but never used                                                                           [33m[4mno-unused-vars[24m[39m
+  [1mLine 1950:20:[22m  'setLeaderId' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 1951:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 1951:18:[22m  'setLeadId' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 1968:10:[22m  'selectedAgent' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 1968:25:[22m  'setSelectedAgent' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2630:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2636:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 2636:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 2742:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 2924:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2946:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 2967:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 2973:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 3021:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 4804:9:[22m   'firstLead' is assigned a value but never used                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 5287:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 5359:9:[22m   'handleSave' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 6106:20:[22m  'setHasError' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+
+webpack compiled with [1m[33m1 warning[39m[22m
